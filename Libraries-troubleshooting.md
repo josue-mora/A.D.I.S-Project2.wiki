@@ -23,7 +23,7 @@ Libraries needed:
 
 Inside the NetBeans IDE do right click on “Libraries” folder:
 
-https://i.imgur.com/LdBB3h3.png
+![](https://i.imgur.com/LdBB3h3.png)
 
 Click on “Add JAR/Folder...” label:
 
